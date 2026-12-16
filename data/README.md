@@ -9,4 +9,4 @@ El dataset utilizado en este proyecto es demasiado pesado para incluirlo directa
 2. Colocar el archivo dentro de esta carpeta (`data`).
 3. Asegurarse de que el nombre del archivo sea `entrenamiento.csv`.
 
-El notebook utiliza este archivo para realizar la carga, limpieza y análisis de los datos.
+El notebook utiliza este archivo para realizar la carga, limpieza y análisis de los datos del proyecto.
