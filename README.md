@@ -72,11 +72,15 @@ El analisis se realizo utilizando Python y las siguientes etapas:
 
 ## Estructura del proyecto
 
-```proyecto-final-nombre-equipo/
-├── README.md          
+```
+├── README.md
 ├── analisis_inmobiliario.ipynb
-└── data/
-    └── entrenamiento.csv 
+├── data/
+│   └── entrenamiento.csv
+└── Images/
+    ├── precio_mediano_ubicacion.png
+    ├── precio_mediano_casas_vs_departamentos.png
+    └── ...
 ```
 
 ## Conclusion
