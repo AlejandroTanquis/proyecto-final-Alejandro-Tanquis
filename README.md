@@ -16,7 +16,7 @@ El proyecto busca responder las siguientes preguntas:
 
 ## Dataset
 
-Se utilizo un conjunto de datos de publicaciones inmobiliarias que contiene informacion sobre propiedades en alquiler y venta en Argentina y otros paises.
+Se utilizo un conjunto de datos de publicaciones inmobiliarias que contiene informacion sobre propiedades en alquiler y venta en Argentina y otros paises dentro del año 2019-2020.
 
 Este dataset fue descargado mediante la web de www.kaggle.com
 
