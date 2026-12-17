@@ -77,10 +77,12 @@ El analisis se realizo utilizando Python y las siguientes etapas:
 ├── analisis_inmobiliario.ipynb
 ├── data/
 │   └── entrenamiento.csv
-└── Images/
-    ├── precio_mediano_ubicacion.png
-    ├── precio_mediano_casas_vs_departamentos.png
-    └── ...
+├── Images/
+│   ├── precio_mediano_ubicacion.png
+│   ├── precio_mediano_casas_vs_departamentos.png
+│   └── ...
+└── presentacion/
+    └── Presentacion_mercado_alquileres_Argentina.pptx
 ```
 
 ## Conclusion
